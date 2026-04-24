@@ -1,0 +1,5 @@
+{
+  "name": "FinOps Vendor Dashboard",
+  "description": "A comprehensive dashboard for FinOps teams to track vendor costs, margins, and burn rates with monthly projections and service-level breakdowns.",
+  "requestFramePermissions": []
+}
